@@ -1,0 +1,2 @@
+# A&R snapshot, December 19, 2026
+194 rows and all original 35 columns; record IDs, artist/organization names, track titles, status and quantitative metrics retained. Direct personal contact, non-public correspondence summaries, rights/clearance notes, URLs and next-action text were blanked. The original correspondence archive remains in ChatGPT Library. Merge on record_id, retain newer edits, and count draft or unverified records separately from sent responses. No current dashboard import assumed.
